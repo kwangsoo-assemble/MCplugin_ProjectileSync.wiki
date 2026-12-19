@@ -1,0 +1,5 @@
+- [Home](Home)
+- [How it works](How-it-works)
+- [Configuration](Configuration)
+- [Building](Building)
+- [History](History)
